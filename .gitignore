@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+temp_files/
+*.pdf
+*.docx
+*.mp4
+*.mp3
